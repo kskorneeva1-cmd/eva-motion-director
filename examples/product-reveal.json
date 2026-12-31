@@ -1,0 +1,8 @@
+{
+  "duration_s": 6,
+  "beats": [
+    {"start_s":0,"end_s":2,"action":"An abstract blue product card enters","focus":"Product silhouette","motion":"Slow eased rise; small anticipation","lighting":"Soft gradient background; bright edge on card","camera":"Locked, clean medium frame","screen_text":"Meet the new design","speech":"none","audio_intent":"Quiet original ambience; subtle entry accent","sound_events":[{"at_s":0.4,"type":"effect","purpose":"Clarify entry","source":"original-soft-sweep","rights":"original"}]},
+    {"start_s":2,"end_s":4,"action":"Feature label appears","focus":"Feature label","motion":"Single reveal with eased settle","lighting":"Keep background restrained","camera":"Slight push in","screen_text":"One clear feature","speech":"none","audio_intent":"Brief confirming click, then quiet","sound_events":[{"at_s":2.2,"type":"effect","purpose":"Confirm label","source":"original-click","rights":"original"}]},
+    {"start_s":4,"end_s":6,"action":"Hold the finished product card","focus":"Product and key text","motion":"Static hold for reading","lighting":"Consistent","camera":"Locked","screen_text":"See the result","speech":"none","audio_intent":"Intentional silence to finish","sound_events":[{"at_s":4,"type":"silence","purpose":"Allow reading","source":"none","rights":"not_applicable"}]}
+  ]
+}
